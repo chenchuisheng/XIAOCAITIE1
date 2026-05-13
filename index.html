@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>XiaoCaiTie Documents</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+    }
+
+    body{
+      font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+      background:#f5f7fb;
+      color:#222;
+      padding:40px 20px;
+    }
+
+    .container{
+      max-width:900px;
+      margin:0 auto;
+    }
+
+    .header{
+      text-align:center;
+      margin-bottom:40px;
+    }
+
+    .header h1{
+      font-size:36px;
+      margin-bottom:12px;
+    }
+
+    .header p{
+      color:#666;
+      font-size:16px;
+    }
+
+    .section{
+      background:#fff;
+      border-radius:16px;
+      padding:28px;
+      margin-bottom:24px;
+      box-shadow:0 4px 20px rgba(0,0,0,0.05);
+    }
+
+    .section h2{
+      margin-bottom:20px;
+      font-size:24px;
+      color:#111;
+    }
+
+    .doc-grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+      gap:16px;
+    }
+
+    .doc-card{
+      border:1px solid #e5e7eb;
+      border-radius:12px;
+      padding:18px;
+      transition:all .2s ease;
+      text-decoration:none;
+      color:#222;
+      background:#fafafa;
+    }
+
+    .doc-card:hover{
+      transform:translateY(-2px);
+      border-color:#999;
+      background:#fff;
+      box-shadow:0 6px 18px rgba(0,0,0,0.08);
+    }
+
+    .doc-title{
+      font-size:18px;
+      font-weight:600;
+      margin-bottom:8px;
+    }
+
+    .doc-desc{
+      color:#666;
+      font-size:14px;
+      line-height:1.5;
+    }
+
+    .footer{
+      text-align:center;
+      margin-top:40px;
+      color:#888;
+      font-size:14px;
+    }
+
+    @media (max-width:640px){
+      .header h1{
+        font-size:28px;
+      }
+
+      .section{
+        padding:20px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <div class="header">
+      <h1>XiaoCaiTie</h1>
+      <p>User Agreement & Privacy Policy Documents</p>
+    </div>
+
+    <!-- User Agreement -->
+    <div class="section">
+      <h2>User Agreement</h2>
+
+      <div class="doc-grid">
+
+        <a class="doc-card" href="./user-agreement-zh-Hans.html">
+          <div class="doc-title">简体中文</div>
+          <div class="doc-desc">
+            用户协议（简体中文版）
+          </div>
+        </a>
+
+        <a class="doc-card" href="./user-agreement-zh-Hant.html">
+          <div class="doc-title">繁體中文</div>
+          <div class="doc-desc">
+            使用者協議（繁體中文版）
+          </div>
+        </a>
+
+        <a class="doc-card" href="./user-agreement-en.html">
+          <div class="doc-title">English</div>
+          <div class="doc-desc">
+            User Agreement (English Version)
+          </div>
+        </a>
+
+        <a class="doc-card" href="./user-agreement-ja.html">
+          <div class="doc-title">日本語</div>
+          <div class="doc-desc">
+            利用規約（日本語版）
+          </div>
+        </a>
+
+      </div>
+    </div>
+
+    <!-- Privacy Policy -->
+    <div class="section">
+      <h2>Privacy Policy</h2>
+
+      <div class="doc-grid">
+
+        <a class="doc-card" href="./privacy-policy-zh-Hans.html">
+          <div class="doc-title">简体中文</div>
+          <div class="doc-desc">
+            隐私政策（简体中文版）
+          </div>
+        </a>
+
+        <a class="doc-card" href="./privacy-policy-zh-Hant.html">
+          <div class="doc-title">繁體中文</div>
+          <div class="doc-desc">
+            隱私政策（繁體中文版）
+          </div>
+        </a>
+
+        <a class="doc-card" href="./privacy-policy-en.html">
+          <div class="doc-title">English</div>
+          <div class="doc-desc">
+            Privacy Policy (English Version)
+          </div>
+        </a>
+
+        <a class="doc-card" href="./privacy-policy-ja.html">
+          <div class="doc-title">日本語</div>
+          <div class="doc-desc">
+            プライバシーポリシー（日本語版）
+          </div>
+        </a>
+
+      </div>
+    </div>
+
+    <div class="footer">
+      © 2026 XiaoCaiTie. All Rights Reserved.
+    </div>
+
+  </div>
+
+</body>
+</html>
